@@ -1,0 +1,14 @@
+# FindIt — Smart Lost & Found System
+# ==============================================================================
+# This application is built 100% using Python's built-in standard libraries:
+# - tkinter  (Graphical User Interface & Dialogs)
+# - sqlite3  (Relational Database Management)
+# - difflib  (Text Similarity / Ratcliff-Obershelp Algorithm)
+# - datetime (Timestamp & Date Validation)
+#
+# NO EXTERNAL PACKAGES ARE REQUIRED.
+# Python 3.8+ (with standard Tkinter included) is all you need.
+#
+# If Tkinter is ever missing on Linux systems, install it via:
+# sudo apt-get install python3-tk
+# (On Windows, Tkinter is included automatically with the standard Python installer).
